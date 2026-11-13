@@ -1,0 +1,13 @@
+0/1 columns: fewest cells a single threshold on a window of draws gets wrong (of 266), and the offset
+  Hypertension          92 errors at offset 3642
+  Smoking               18 errors at offset 0
+  Ischemic.Sympotoms    26 errors at offset 4484
+  (Male, Hyperlipemia, Diabetes and Coronary.heart.disease: 0, 1, 0 and 0 errors in the recipe's own windows)
+Numeric and coded columns: largest |correlation| with a window of draws
+  SBP                  |r| = 0.263 at offset 4567
+  DBP                  |r| = 0.237 at offset 2567
+  Admission.mRS.score  |r| = 0.233 at offset 5346
+  Suzuki.Stage         |r| = 0.222 at offset 3382
+  Surgical.type        |r| = 0.246 at offset 6608
+Smoking given Male (no female smokes): fewest errors among the 166 males for a threshold on any window
+   (14, 1145) (errors, offset) of 166 males
