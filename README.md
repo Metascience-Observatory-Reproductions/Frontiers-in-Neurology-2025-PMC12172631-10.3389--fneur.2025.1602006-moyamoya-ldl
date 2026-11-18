@@ -38,6 +38,8 @@ Sheet row *i* takes element `ROWS[i]` of vectors of length N = 564: elements 0-6
 143-344 for Group 2. Both streams are seeded with 123.
 
 ```python
+import numpy as np
+
 np.random.seed(123); N = 564                                        # Python, NumPy legacy generator
 u_male = np.random.rand(N)                                          # Male = 1 where u_male > 0.395
 Age = np.trunc(np.clip(np.random.normal(51, 5, N), 45, 60))
